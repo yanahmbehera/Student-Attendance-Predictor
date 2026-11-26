@@ -130,11 +130,5 @@ The application includes predefined verification test cases covering:
 - Invalid attendance input
 - Attendance shortage prediction
 - Invalid student ID lookup
-
-## Contributors
-
-Add your team members' names here.
-
----
-
+  
 *Developed as a Python programming project.*
